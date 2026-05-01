@@ -7,7 +7,7 @@ export const personalInfo = {
   email: "1dt23is172@dsatm.edu.in",
   github: "https://github.com/Ujjwal092",
   linkedin: "https://www.linkedin.com/in/ujjwalkumar0920",
-  resumeUrl: "/Ujjwal_updated.pdf",
+  resumeUrl: "/Ujjwal_Kumar_DSATM.pdf",
   availableForWork: true,
 };
 
