@@ -7,19 +7,19 @@ export const personalInfo = {
   email: "1dt23is172@dsatm.edu.in",
   github: "https://github.com/Ujjwal092",
   linkedin: "https://www.linkedin.com/in/ujjwalkumar0920",
-  resumeUrl: "/Ujjwal_Kumar_DSATM.pdf",
+  resumeUrl: "/Ujjwal_Resume_Final.pdf",
   availableForWork: true,
 };
 
 export const aboutParagraphs = [
   "I’m a Computer Science student focused on building scalable full-stack applications using the MERN stack and backend systems. I enjoy solving real-world problems with clean architecture and efficient code.",
   "I have built and deployed production-level applications including an edtech platform with authentication, payments, and caching optimization, as well as a blockchain-based decentralized application.",
-  "Currently, I am actively practicing DSA (350+ problems solved), improving my problem solving skills, and preparing for software engineering roles.",
+  "Currently, I am actively practicing DSA (450+ problems solved), improving my problem solving skills, and preparing for software engineering roles.",
 ];
 
 export const stats = [
-  { value: "4+", label: "Major Projects" },
-  { value: "350+", label: "DSA Problems" },
+  { value: "5+", label: "Major Projects" },
+  { value: "450+", label: "DSA Problems" },
   { value: "4★", label: "HackerRank" },
   { value: "50+", label: "LeetCode Streak" },
 ];
@@ -27,73 +27,90 @@ export const stats = [
 export const projects = [
   {
     id: 1,
-    title: "StudyNotion",
-    type: "Full-Stack EdTech Platform",
+    title: "CartSyy",
+    type: "AI-Powered E-Commerce Platform",
     description:
-      "A scalable MERN-based edtech platform enabling instructors to create, manage, and monetize courses with authentication, payments, and performance optimization.",
+      "A full-stack e-commerce platform with secure payments, AI-powered recommendations, and an admin management system.",
     highlights: [
-      "JWT + Google OAuth authentication",
-      "Razorpay payment integration",
-      "Redis caching improved performance by ~50%",
-      "Resolved production issues (CORS, SMTP via Brevo API)",
+      "JWT authentication & role-based access",
+      "Stripe payment integration",
+      "AI shopping assistant & recommendations",
+      "Dockerized backend with automated testing",
     ],
-    tech: ["React", "Node.js", "MongoDB", "Redis", "Razorpay", "Cloudinary"],
-    liveUrl: "https://studynotion-sandy-seven.vercel.app/",
-    githubUrl: "https://github.com/Ujjwal092/StudyNotion",
-    accentColor: "#60a5fa",
+    tech: ["React", "Node.js", "PostgreSQL", "Stripe", "Gemini API", "Docker"],
+    liveUrl: "https://cartsyy-ujjwal092s-projects.vercel.app/",
+    githubUrl: "Ujjwal092/ShopMate",
+    accentColor: "#34d399",
   },
   {
     id: 2,
-    title: "Vending Machine DApp",
-    type: "Blockchain Application",
+    title: "GateKeeper",
+    type: "Distributed API Rate Limiter",
     description:
-      "A decentralized vending machine application with smart contracts, MetaMask integration, and real on-chain transactions on Sepolia testnet.",
+      "A Redis-backed distributed rate limiter supporting multiple rate-limiting algorithms with atomic request handling.",
     highlights: [
-      "Optimized smart contracts (~35k gas)",
-      "MetaMask wallet integration",
-      "Oracle-based dynamic pricing",
-      "9+ test cases with Hardhat",
+      "Token Bucket, Sliding Window & Leaky Bucket",
+      "Strategy & Factory design patterns",
+      "Redis Lua scripts for atomic operations",
+      "Dockerized and load tested with k6",
     ],
-    tech: ["Solidity", "Hardhat", "Ethers.js", "React"],
-    liveUrl: "https://vending-machine-hard-hat.vercel.app/",
-    githubUrl: "https://github.com/Ujjwal092/Vending-Machine-HardHat",
-    accentColor: "#a78bfa",
+    tech: ["Node.js", "Redis", "Lua", "Docker", "k6"],
+    liveUrl: "https://github.com/Ujjwal092/Gate-Keeper",
+    githubUrl: "https://github.com/Ujjwal092/Gate-Keeperr",
+    accentColor: "#f59e0b",
   },
   {
     id: 3,
-    title: "CartSyy",
-    type: "AI-Powered E-commerce Platform",
+    title: "StudyNotion",
+    type: "Full-Stack EdTech Platform",
     description:
-      "A full-stack e-commerce platform with AI-based product recommendations, secure payments, and scalable backend architecture.",
+      "A full-stack EdTech platform for course creation, learning, payments, and role-based management.",
     highlights: [
-      "Stripe payment integration",
-      "AI-based recommendations",
-      "Pagination & optimized APIs",
-      "Admin dashboard for management",
+      "JWT & Google OAuth authentication",
+      "Razorpay payment integration",
+      "Redis caching for faster API responses",
+      "Role-based student, instructor, and admin portals",
     ],
-    tech: ["MERN", "PostgreSQL", "Stripe", "AI"],
-    liveUrl: "ADD_LIVE_LINK",
-    githubUrl: "https://github.com/Ujjwal092/ShopMate",
-    accentColor: "#34d399",
+    tech: ["React", "Node.js", "MongoDB", "Redis", "Razorpay"],
+    liveUrl: "https://studynotion-sandy-seven.vercel.app/",
+    githubUrl: "Ujjwal092/StudyNotion",
+    accentColor: "#60a5fa",
   },
+
   {
     id: 4,
     title: "Chatefy",
     type: "Real-Time Chat Application",
     description:
-      "A real-time chat application built using MERN stack and Socket.IO, enabling seamless instant messaging with low-latency communication and secure authentication.",
+      "A real-time chat application enabling instant messaging with secure authentication and a responsive user experience.",
     highlights: [
-      "Real-time messaging using Socket.IO",
-      "Low-latency bidirectional communication via WebSockets",
-      "Typing indicators for enhanced user interaction",
-      "JWT-based authentication and user profile management",
-      "Responsive and user-friendly chat interface",
-      "Deployed application with end-to-end functionality on Vercel and Render",
+      "Real-time messaging with Socket.IO",
+      "JWT-based authentication",
+      "Typing indicators and online presence",
+      "Responsive chat interface",
     ],
     tech: ["React", "Node.js", "Express.js", "MongoDB", "Socket.IO", "JWT"],
     liveUrl: "https://chate-fy-mern.vercel.app",
-    githubUrl: "https://github.com/Ujjwal092/Chate-fy",
+    githubUrl: "Ujjwal092/Chate-fy",
     accentColor: "#22c55e",
+  },
+
+  {
+    id: 5,
+    title: "Vending Machine DApp",
+    type: "Blockchain Application",
+    description:
+      "A decentralized vending machine application using smart contracts and on-chain transactions.",
+    highlights: [
+      "Solidity smart contracts",
+      "MetaMask wallet integration",
+      "Oracle-based dynamic pricing",
+      "Hardhat testing on Sepolia",
+    ],
+    tech: ["Solidity", "Hardhat", "Ethers.js", "React"],
+    liveUrl: "https://vending-machine-hard-hat.vercel.app/",
+    githubUrl: "Ujjwal092/Vending-Machine-HardHat",
+    accentColor: "#a78bfa",
   },
 ];
 
@@ -105,13 +122,13 @@ export const experience = [
     type: "Internship",
     period: "Feb 2026 – Apr 2026",
     contributions: [
-      "• Developed and optimized RESTful APIs using Node.js and Express, improving backend responsiveness and system efficiency",
-      "• Built a document verification pipeline by migrating from Tesseract OCR to Google Vision OCR, significantly improving text extraction accuracy for ID verification workflows",
-      "• Debugged and resolved production-level frontend and backend issues, improving platform reliability and reducing workflow disruptions",
-      "• Improved React frontend performance by reducing unnecessary re-renders and building reusable, responsive UI components",
+      "Built responsive production interfaces from Figma using React.js.",
+      "Developed an AI-powered document verification pipeline using Google Vision OCR and Gemini API.",
+      "Debugged production issues and collaborated with designers and backend engineers in agile workflows.",
     ],
     accentColor: "#60a5fa",
   },
+
   {
     id: 2,
     role: "Frontend Developer Intern",
@@ -119,10 +136,9 @@ export const experience = [
     type: "Internship",
     period: "Nov 2025 – Feb 2026",
     contributions: [
-      "• Developed responsive and scalable UI components across ERP, LMS, and ITMS platforms",
-      "• Integrated REST APIs and implemented dynamic real-time data rendering to improve user interaction",
-      "• Improved frontend maintainability through reusable component architecture and cleaner development practices",
-      "• Collaborated with cross-functional teams to deliver production-ready web features efficiently",
+      "Built responsive UI components across ERP, LMS, and ITMS platforms.",
+      "Integrated REST APIs with dynamic data rendering.",
+      "Collaborated with cross-functional teams to deliver production-ready features.",
     ],
     accentColor: "#34d399",
   },
@@ -132,7 +148,7 @@ export const achievements = [
   {
     icon: "🏆",
     title: "DSA Practice",
-    desc: "Solved 350+ problems across LeetCode, HackerRank, CodeChef , takeUforward, and GeeksforGeeks",
+    desc: "Solved 450+ problems across LeetCode, HackerRank, CodeChef , takeUforward, and GeeksforGeeks",
     color: "#fbbf24",
   },
   {
@@ -158,7 +174,7 @@ export const certifications = [
   },
   {
     icon: "📘",
-    name: "Agile Software Development Methodology",
+    name: "Blockchain",
     issuer: "Infosys Springboard",
     colorClass: "green",
   },
@@ -168,7 +184,7 @@ export const skills = [
   {
     category: "Languages",
     color: "#60a5fa",
-    items: ["Java", "JavaScript", "Python", "SQL", "C++"],
+    items: ["Java", "JavaScript", "SQL"],
   },
   {
     category: "Frontend",
