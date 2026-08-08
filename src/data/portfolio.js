@@ -39,7 +39,7 @@ export const projects = [
     ],
     tech: ["React", "Node.js", "PostgreSQL", "Stripe", "Gemini API", "Docker"],
     liveUrl: "https://cartsyy-ujjwal092s-projects.vercel.app/",
-    githubUrl: "Ujjwal092/ShopMate",
+    githubUrl: "https://github.com/Ujjwal092/ShopMate",
     accentColor: "#34d399",
   },
   {
